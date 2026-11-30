@@ -101,12 +101,12 @@ export const DEFAULT_STATE = {
     address: "",
   },
   quote: {
-    number: "286",
+    number: "",
     issueDate: todayInLocalTime(),
     orderNumber: "1",
     currency: "PEN",
     taxRate: 10.5,
-    validityDays: 3,
+    validityDays: 1,
   },
   event: {
     title: "Servicio de barra libre",
@@ -114,7 +114,7 @@ export const DEFAULT_STATE = {
     date: "2026-11-27",
     startTime: "15:30",
     endTime: "21:30",
-    location: "La Molina, Lima",
+    location: "",
   },
   costing: {
     fixedCost: 3340,
