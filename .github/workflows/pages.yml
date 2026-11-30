@@ -30,7 +30,7 @@ jobs:
       - name: Preparar los archivos del sitio
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: ./dist
 
       - name: Publicar
         id: deployment
