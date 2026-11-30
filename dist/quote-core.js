@@ -111,9 +111,9 @@ export const DEFAULT_STATE = {
   event: {
     title: "Servicio de barra libre",
     pax: 120,
-    date: "2026-11-27",
-    startTime: "15:30",
-    endTime: "21:30",
+    date: "",
+    startTime: "",
+    endTime: "",
     location: "",
   },
   costing: {
