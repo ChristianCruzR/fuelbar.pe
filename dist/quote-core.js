@@ -144,7 +144,7 @@ export const DEFAULT_STATE = {
     "Válido sólo para la fecha y hora coordinada. En caso de postergaciones o cambios de hora/fecha, estaría sujeto a disponibilidad del negocio (Fuelbar).",
   ],
   includedServices: [
-    "Coordinador de evento (6 horas de servicio + 2 horas de instalación/desinstalación) 1 Bartender, 1 Ayudante, personal totalmente uniformado, volkswagen vintage completamente equipado.",
+    "Cooooordinador de evento (6 horas de servicio + 2 horas de instalación/desinstalación) 1 Bartender, 1 Ayudante, personal totalmente uniformado, volkswagen vintage completamente equipado.",
     "Utensilios y herramientas profesionales de bar, Carta, Zumo de frutas naturales, jarabes incluídos, hielo, insumos artesanales, decoración, servilletas, vasos, extintor.",
   ],
   additionalNotes: "",
