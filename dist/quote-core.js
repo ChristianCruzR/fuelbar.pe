@@ -154,7 +154,7 @@ export const DEFAULT_STATE = {
   includedServices: [
     "Coordinador de evento: 2 personas totalmente uniformadas (4 horas de servicio + tiempo adicional de instalación y desinstalación).",
     "Barra móvil, utensilios de bar, hielo, limón, pulpa de maracuyá, jarabe de goma, Ginger ale, gaseosa, vasos acrílicos, sorbetes y servilletas.",
-      ],
+  ],
   additionalNotes: "",
 };
 
