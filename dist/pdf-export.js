@@ -497,7 +497,7 @@ export async function createQuotePdfBlob(state) {
     drawLine(MARGIN, 43, PAGE_WIDTH - MARGIN);
     drawTopText(state.company.website || state.company.displayName || "FuelBar", MARGIN, 34, { size: 7.6, color: colors.muted });
     drawTopText(
-      `Cotización ${state.quote.number || ""} · Página ${index + 1} de ${pages.length} · Válida por ${escapeHtml(state.quote.validityDays)} días calendario`,
+      `Cotización ${state.quote.number || ""} · Página ${index + 1} de ${pages.length} · Válida por ${state.quote.validityDays ?? ""} días calendario`,
       PAGE_WIDTH - MARGIN,
       34,
       { size: 7.6, align: "right", color: colors.muted },
