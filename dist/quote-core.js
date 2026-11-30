@@ -110,7 +110,7 @@ export const DEFAULT_STATE = {
   },
   event: {
     title: "Servicio de barra libre",
-    pax: 120,
+    pax: ,
     date: "",
     startTime: "",
     endTime: "",
